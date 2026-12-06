@@ -1,0 +1,19 @@
+# Meta Muse / Meta AI for Quantumult X
+# Endpoint references: https://github.com/juner922/muse-loon-rules
+# https://github.com/Ysan-one/shadowrocket-config#readme
+# Shared Meta login, Facebook and WhatsApp hosts stay with the social rules.
+
+HOST-SUFFIX,muse.ai,AI
+HOST-SUFFIX,meta.ai,AI
+HOST-SUFFIX,metaaivm.com,AI
+HOST-SUFFIX,metaaiusercontent.com,AI
+HOST-SUFFIX,ecto1usercontent.com,AI
+HOST-SUFFIX,meta-agents-apps.workers.dev,AI
+
+# Match individual gateway hosts, not their shared providers.
+HOST,hatch.ecto1.ai,AI
+HOST,node.hatch.one,AI
+HOST,meta.privacy-gateway.cloudflare.com,AI
+HOST,meta.hpke-keys.privacy-gateway.cloudflare.com,AI
+HOST,meta-ohttp-relay-prod.fastly-edge.com,AI
+HOST,meta-ohttp-config-prod.fastly-edge.com,AI
