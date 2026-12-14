@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-11T15:27:55.456826+00:00",
+  "timestamp": "2026-12-14T14:35:20.028256+00:00",
   "source_stats": {
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMax/ChinaMax.list": 12685,
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Advertising/Advertising.list": 781,
-    "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt": 103529,
-    "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild2_big.txt": 213744,
-    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.medium.txt": 262879,
+    "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt": 101921,
+    "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild2_big.txt": 214478,
+    "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif.medium.txt": 268260,
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list": 291156,
-    "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list": 224204,
+    "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list": 226314,
     "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX.list": 997,
     "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/rule/QuantumultX/Adblock4limbo.list": 551,
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/ChinaMax/ChinaMax.list": 118800,
@@ -16,20 +16,20 @@
   "failed_sources": [],
   "before_dedup": {
     "Loon直连规则": 12920,
-    "Loon广告规则": 455718,
+    "Loon广告规则": 459779,
     "QX直连规则": 119035,
-    "QX广告规则": 851192
+    "QX广告规则": 858958
   },
   "after_dedup": {
     "Loon直连规则": 12867,
-    "Loon广告规则": 442285,
+    "Loon广告规则": 446560,
     "QX直连规则": 118477,
-    "QX广告规则": 641668
+    "QX广告规则": 650011
   },
   "final_counts": {
     "Loon/direct-rules.list": 12867,
-    "Loon/ad-rules.list": 442285,
+    "Loon/ad-rules.list": 446560,
     "QuantumultX/direct-rules.list": 118477,
-    "QuantumultX/ad-rules.list": 641668
+    "QuantumultX/ad-rules.list": 650011
   }
 }
