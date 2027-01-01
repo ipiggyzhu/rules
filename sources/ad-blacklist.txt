@@ -297,7 +297,6 @@ log.zijieapi.com
 ltscsy.qq.com
 luimg.baidu.com
 mads.meituan.com
-map.thb205.com
 maplehaze.cn
 mediaad.tadu.com
 megadatav7.ultralisk.cn
@@ -488,9 +487,6 @@ vali-g1.cp31.ott.cibntv.net
 valipl.cp31.ott.cibntv.net
 vas-lf-x.snssdk.com
 vcs.zijieapi.com
-vdn5-1.vzuu.com
-vdn5.vzuu.com
-vdn6.vzuu.com
 viav-cse.avlyun.com
 vivotest.oss-cn-beijing.aliyuncs.com
 vod-settings.bytedanceapi.com
