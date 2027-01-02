@@ -1,0 +1,21 @@
+# Hongguo (红果短剧) direct rules for Quantumult X
+# VPN always-on: content API and video CDN must go direct, foreign egress is region-blocked.
+# Add as filter_remote and keep it before the final/proxy fallback.
+# Ad subdomains also live under qznovelvod.com / byteimg.com; put any ad reject rules before this list.
+
+HOST-SUFFIX,fqnovel.com,DIRECT
+HOST,reading.snssdk.com,DIRECT
+HOST-SUFFIX,qznovelvod.com,DIRECT
+HOST-SUFFIX,qznovelpic.com,DIRECT
+HOST-SUFFIX,qznovelstatic.com,DIRECT
+HOST-SUFFIX,fqnovelpic.com,DIRECT
+HOST-SUFFIX,fqnovelstatic.com,DIRECT
+HOST-SUFFIX,fqnovelvod.com,DIRECT
+HOST-SUFFIX,fqnovelim.com,DIRECT
+HOST-SUFFIX,hongguo.com,DIRECT
+HOST,hongguo.douyin.com,DIRECT
+HOST-SUFFIX,byteimg.com,DIRECT
+HOST-SUFFIX,pstatp.com,DIRECT
+HOST-SUFFIX,bytecdn.cn,DIRECT
+HOST-SUFFIX,zjcdn.com,DIRECT
+HOST,dig.bdurl.net,DIRECT
