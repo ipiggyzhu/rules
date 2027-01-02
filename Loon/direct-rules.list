@@ -1,7 +1,7 @@
 # Title: Loon Direct Rules
 # Description: Auto-generated. Do not edit manually.
-# Updated: 2026-11-22T05:42:32Z
-# Total: 12867
+# Updated: 2027-01-02T04:44:19Z
+# Total: 12878
 
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay
@@ -59,6 +59,7 @@ DOMAIN-SUFFIX,deepseeksvc.com
 DOMAIN-SUFFIX,dianping.com
 DOMAIN-SUFFIX,didichuxing.com
 DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,dig.bdurl.net
 DOMAIN-SUFFIX,dingtalk.com
 DOMAIN-SUFFIX,dingtalkapps.com
 DOMAIN-SUFFIX,dingtalkcdn.com
@@ -77,12 +78,18 @@ DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,elemecdn.com
 DOMAIN-SUFFIX,elong.com
 DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,fqnovel.com
+DOMAIN-SUFFIX,fqnovelim.com
+DOMAIN-SUFFIX,fqnovelpic.com
+DOMAIN-SUFFIX,fqnovelstatic.com
+DOMAIN-SUFFIX,fqnovelvod.com
 DOMAIN-SUFFIX,gaode.com
 DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,hailuoai.com
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,heytap.com
 DOMAIN-SUFFIX,hicloud.com
+DOMAIN-SUFFIX,hongguo.com
 DOMAIN-SUFFIX,honor.com
 DOMAIN-SUFFIX,hoyolab.com
 DOMAIN-SUFFIX,hoyoverse.com
@@ -163,6 +170,9 @@ DOMAIN-SUFFIX,qingting.fm
 DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,qunar.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qznovelpic.com
+DOMAIN-SUFFIX,qznovelstatic.com
+DOMAIN-SUFFIX,qznovelvod.com
 DOMAIN-SUFFIX,realme.com
 DOMAIN-SUFFIX,sankuai.com
 DOMAIN-SUFFIX,sensetime.com
@@ -251,6 +261,7 @@ DOMAIN-SUFFIX,z.ai
 DOMAIN-SUFFIX,zhihu.com
 DOMAIN-SUFFIX,zhimg.com
 DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,zjcdn.com
 IP-CIDR,0.0.0.0/32,no-resolve
 IP-CIDR,1.0.1.0/24,no-resolve
 IP-CIDR,1.0.2.0/23,no-resolve

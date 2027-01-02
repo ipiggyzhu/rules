@@ -1,7 +1,7 @@
 # Title: QuantumultX Direct Rules
 # Description: Auto-generated. Do not edit manually.
-# Updated: 2026-11-22T05:43:06Z
-# Total: 118477
+# Updated: 2027-01-02T04:44:35Z
+# Total: 118478
 
 HOST,1-fss24-s0.streamhoster.com
 HOST,14033.live.streamtheworld.com
@@ -45665,6 +45665,7 @@ HOST-SUFFIX,hongen.com
 HOST-SUFFIX,hongfasi.net
 HOST-SUFFIX,hongfuloi.com
 HOST-SUFFIX,hongganshebei.net
+HOST-SUFFIX,hongguo.com
 HOST-SUFFIX,hongguoduanju.com
 HOST-SUFFIX,hongguogame.com
 HOST-SUFFIX,hongguoyouxi.com
