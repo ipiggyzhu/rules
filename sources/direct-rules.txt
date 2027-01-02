@@ -283,3 +283,17 @@ qhimg.com
 qhres.com
 qhres2.com
 qhstatic.com
+
+# Hongguo / Fanqie short drama (direct, foreign egress is region-blocked)
+fqnovel.com
+qznovelvod.com
+qznovelpic.com
+qznovelstatic.com
+fqnovelpic.com
+fqnovelstatic.com
+fqnovelvod.com
+fqnovelim.com
+hongguo.com
+zjcdn.com
+reading.snssdk.com
+dig.bdurl.net
